@@ -16,4 +16,4 @@ There can be up to four players, with colors Red, Green, Blue and Yellow. Each a
 * 1pc electric capacitor 10uF
 
 ### How to build
-![Breadboard image](https://github.com/florianoverkamp/MultiCyclone/raw/main/MultiCyclone_bb.png)
+![Breadboard image](../img/MultiCyclone_bb.png)
